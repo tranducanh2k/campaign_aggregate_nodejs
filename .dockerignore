@@ -1,0 +1,4 @@
+node_modules
+*.csv
+*.md
+index.test.js

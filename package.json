@@ -1,0 +1,15 @@
+{
+  "name": "campaign-analytics",
+  "version": "1.0.0",
+  "description": "Aggregates campaign CSV data and outputs top CTR/CPA reports",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "csv-parse": "^6.2.1"
+  }
+}
