@@ -18,7 +18,7 @@ A Node.js CLI that processes a large advertising CSV file and produces two aggre
 ```bash
 # Clone and install
 git clone <repo-url>
-cd campaign-analytics
+cd campaign_aggregate_nodejs
 npm install
 ```
 
